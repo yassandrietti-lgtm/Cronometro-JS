@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronômetro em JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Cronômetro</h1>
+
+    <!-- Visor: o JavaScript atualiza este texto várias vezes por segundo -->
+    <div id="visor">00:00:00.00</div>
+
+    <!-- Botões de controle -->
+    <div class="botoes">
+      <button id="btn-iniciar">Iniciar</button>
+      <button id="btn-pausar" disabled>Pausar</button>
+      <button id="btn-volta" disabled>Volta</button>
+      <button id="btn-zerar" disabled>Zerar</button>
+    </div>
+
+    <!-- Lista onde as voltas marcadas vão aparecendo -->
+    <ol id="lista-voltas"></ol>
+    </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
